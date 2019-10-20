@@ -1,14 +1,14 @@
 REWHARD håller på att bygga upp en struktur för att ge forskare, primärt i Sverige, service på ett flertal olika sätt: tillgång till väl dokumenterade data, hjälp med analyser av data som av sekretesskäl inte kan lämnas ut, visualisering av data online, delning av statistiska syntaxfiler, rådgivning vid planering av studier samt vid beställning och kontroll av data från myndigheter och inkluderade kohortstudier. Vi kommer även att organisera seminarier om användningen av svenska databaser för forskning inom REWHARDS område. En mer detaljerad, samlad beskrivning av dessa tjänster kommer under 2020. Information om hur man redan idag kan använda SLOSH och LNU finns på respektive nods hemsida.
   
 # Innehållsförteckning
-1. [Projekt](##Projekt)
-    * [Harmonisering av LNU och SLOSH](###Harmonisering-av-LNU-och-SLOSH)
-2. [Datatvätt](##Datatvätt)
-3. [Analys](##Analys)
-4. [Index](##Index)
-    * [Effort-Reward imbalance model](###Effort-Reward-Imbalance-Model)
-5. [Enkäter](##Enkäter)
-6. [Register](##Register)
+1. [Projekt](#Projekt)
+    * [Harmonisering av LNU och SLOSH](#Harmonisering-av-LNU-och-SLOSH)
+2. [Datatvätt](#Datatvätt)
+3. [Analys](#Analys)
+4. [Index](#Index)
+    * [Effort-Reward imbalance model](#Effort-Reward-Imbalance-Model)
+5. [Enkäter](#Enkäter)
+6. [Register](#Register)
 ***  
 ## Projekt
 Det finns många olika projekt.
