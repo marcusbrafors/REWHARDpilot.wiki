@@ -6,7 +6,6 @@ REWHARD håller på att bygga upp en struktur för att ge forskare, primärt i S
 2. [Datatvätt](#Datatvätt)
 3. [Analys](#Analys)
 4. [Index](#Index)
-    * [Effort-Reward imbalance model](#Effort-Reward-Imbalance-Model)
 5. [Enkäter](#Enkäter)
 6. [Register](#Register)
 ***  
@@ -14,11 +13,11 @@ REWHARD håller på att bygga upp en struktur för att ge forskare, primärt i S
 Det finns många olika projekt.
 ### Harmonisering av LNU och SLOSH
 SLOSH och LNU innehåller båda information från Statistika Centralbyrån (SCB) om yrkesgrupper i form av s.k. [SSYK](https://www.scb.se/dokumentation/klassifikationer-och-standarder/standard-for-svensk-yrkesklassificering-ssyk/). I det här projektet utforskas möjligheterna att harmonisera variabler från SLOSH med variabler från LNU med hjälp av den SSYK-variabel som förekommer i båda databaserna. Här återfinns de syntax som använts i projektet. 
-* [Data från LNU](https://github.com/marcusbrafors/REWHARDpilot/blob/master/Harmonisering%20Data%20fr%C3%A5n%20LNU.ipynb)
+* [Data från LNU](https://nbviewer.jupyter.org/github/marcusbrafors/REWHARDpilot/blob/master/Harmonisering%20Data%20fr%C3%A5n%20LNU.ipynb)
 ## Datatvätt
 ## Analys
 ## Index
 Många variabler kan kombineras för att skapa intressanta index. Här finner du en rad olika index som går att skapa utifrån variablerna i REWHARD:s databaser. Varje syntax omfattar förklaringar av index samt referenser till publikationer i vilka index omnämns.
-* Effort-Reward Imbalance Model (ERI)
+* [Effort Reward imbalance model](https://github.com/marcusbrafors/REWHARDpilot/blob/master/Effort-Reward%20Imbalance%20exempel.ipynb)
 ## Enkäter
 ## Register
