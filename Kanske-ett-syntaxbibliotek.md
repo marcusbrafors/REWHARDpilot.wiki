@@ -12,8 +12,11 @@ REWHARD håller på att bygga upp en struktur för att ge forskare, primärt i S
 ## Projekt
 Det finns många olika projekt.
 ### Harmonisering av LNU och SLOSH
-SLOSH och LNU innehåller båda information från Statistika Centralbyrån (SCB) om yrkesgrupper i form av s.k. [SSYK](https://www.scb.se/dokumentation/klassifikationer-och-standarder/standard-for-svensk-yrkesklassificering-ssyk/). I det här projektet utforskas möjligheterna att harmonisera variabler från SLOSH med variabler från LNU med hjälp av den SSYK-variabel som förekommer i båda databaserna. Här återfinns de syntax som använts i projektet. 
-* [Data från LNU](https://nbviewer.jupyter.org/github/marcusbrafors/REWHARDpilot/blob/master/Harmonisering%20Data%20fr%C3%A5n%20LNU.ipynb)
+SLOSH och LNU innehåller båda information från Statistika Centralbyrån (SCB) om yrkesgrupper i form av s.k. [SSYK](https://www.scb.se/dokumentation/klassifikationer-och-standarder/standard-for-svensk-yrkesklassificering-ssyk/). I det här projektet utforskas möjligheterna att harmonisera variabler från SLOSH med variabler från LNU med hjälp av den SSYK-variabel som förekommer i båda databaserna. Här återfinns de syntax som använts i projektet.  
+ 
+* [Data från LNU](https://nbviewer.jupyter.org/github/marcusbrafors/REWHARDpilot/blob/master/Harmonisering%20Data%20fr%C3%A5n%20LNU.ipynb)  
+  
+* [Data från SLOSH](https://nbviewer.jupyter.org/github/marcusbrafors/REWHARDpilot/blob/master/Harmonisering%20data%20fr%C3%A5n%20SLOSH.ipynb)
 ## Datatvätt
 ## Analys
 ## Index
