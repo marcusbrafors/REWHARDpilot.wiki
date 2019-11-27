@@ -16,7 +16,9 @@ SLOSH och LNU innehåller båda information från Statistika Centralbyrån (SCB)
  
 * [Data från LNU](https://nbviewer.jupyter.org/github/marcusbrafors/REWHARDpilot/blob/master/Harmonisering%20Data%20fr%C3%A5n%20LNU.ipynb)  
   
-* [Data från SLOSH](https://nbviewer.jupyter.org/github/marcusbrafors/REWHARDpilot/blob/master/Harmonisering%20data%20fr%C3%A5n%20SLOSH.ipynb)
+* [Data från SLOSH](https://nbviewer.jupyter.org/github/marcusbrafors/REWHARDpilot/blob/master/Harmonisering%20data%20fr%C3%A5n%20SLOSH.ipynb)  
+*[Faktoranalys](https://nbviewer.jupyter.org/github/marcusbrafors/REWHARDpilot/blob/master/Harmonisering%20Faktoranalys.ipynb)
+
 ## Datatvätt
 ## Analys
 ## Index
